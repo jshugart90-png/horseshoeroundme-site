@@ -1,24 +1,24 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "Monday refresh: CoS nominates YT IDs → swap thumbs under assets/watch/ → John OKs one batch. Site does not read Ready/Posted (Nextcloud only).",
   "videos": [
     {
-      "id": "gZhRVWfwJJU",
-      "title": "The Range Safety NCO When You Ask \"Can We Go Yet?\"",
-      "url": "https://www.youtube.com/shorts/gZhRVWfwJJU",
-      "thumb": "/assets/watch/gZhRVWfwJJU.jpg"
+      "id": "z4ax4iNHJmE",
+      "title": "Getting Out Of The Military Was The Easy Part",
+      "url": "https://www.youtube.com/shorts/z4ax4iNHJmE",
+      "thumb": "/assets/watch/z4ax4iNHJmE.jpg"
     },
     {
-      "id": "_9CSvofiihI",
-      "title": "Never Ask the Army Cook What's in It",
-      "url": "https://www.youtube.com/shorts/_9CSvofiihI",
-      "thumb": "/assets/watch/_9CSvofiihI.jpg"
+      "id": "iWKYOEC9Pfk",
+      "title": "Military Spouses Are On A Different Level",
+      "url": "https://www.youtube.com/shorts/iWKYOEC9Pfk",
+      "thumb": "/assets/watch/iWKYOEC9Pfk.jpg"
     },
     {
-      "id": "r9GF58_k1x8",
-      "title": "Warrant Officers: The Sergeant Who Escaped",
-      "url": "https://www.youtube.com/shorts/r9GF58_k1x8",
-      "thumb": "/assets/watch/r9GF58_k1x8.jpg"
+      "id": "i0gHPQFyXA4",
+      "title": "The Most Powerful Person In The Military",
+      "url": "https://www.youtube.com/shorts/i0gHPQFyXA4",
+      "thumb": "/assets/watch/i0gHPQFyXA4.jpg"
     }
   ]
 }
