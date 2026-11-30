@@ -172,6 +172,7 @@ section{padding:92px 0}
 .news{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .news .inner{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:start}
 .news p.lead{color:var(--cream-dim);font-size:17px;max-width:46ch;margin-top:2px}
+.news p.lead a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .form{background:var(--ink);border:1px solid var(--line-gold);padding:30px}
 .field{margin-bottom:18px}
 .field label{display:block;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--cream-dim);margin-bottom:8px}
