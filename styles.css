@@ -450,3 +450,14 @@ body.signup-popup-open{overflow:hidden}
   /* keep the strip slim on phones: smaller side padding so the line fits in 2 rows */
   .signup-strip .signup-strip-inner{padding-left:14px;padding-right:14px}
 }
+
+/* Hidden "Coming Q1 2027" preview page (2026-12-10, branch preview/2026-12-10-coming-q1). Not linked, noindex. */
+.drops.coming-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+@media (min-width:1000px){.drops.coming-grid{grid-template-columns:repeat(4,1fr)}}
+.coming-card{cursor:default}
+.coming-card:hover{border-color:var(--line);transform:none}
+.coming-card:hover .drop-media img{transform:none}
+.coming-card h3{padding-bottom:18px;margin-bottom:0}
+@media (max-width:480px){.coming-card h3{font-size:17px;padding:0 12px 14px;margin-top:10px}}
+/* keep the 2-up phone cards square: the shared .drop-media min-height of 220px made them tall and cropped the shirt sides */
+.coming-grid .drop-media{min-height:0}
