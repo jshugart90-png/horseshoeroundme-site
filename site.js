@@ -177,6 +177,9 @@
       return iframe.getBoundingClientRect().height > 40;
     }
     function markReady(el) {
+      // Beehiiv's iframe ships without a title; screen readers need one (Lighthouse frame-title).
+      var fr = el.querySelector('iframe');
+      if (fr && !fr.getAttribute('title')) fr.setAttribute('title', 'Newsletter signup form');
       if (!mountLooksLive(el)) return false;
       el.classList.add('beehiiv-ready');
       return true;

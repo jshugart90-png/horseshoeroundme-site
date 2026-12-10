@@ -19,9 +19,10 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/assets/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800;900&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/saira-condensed-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/saira-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 
 </head>
@@ -30,7 +31,7 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand-lockup" href="/">
-        <img src="/assets/logo.png" width="38" height="38" alt="Horseshoe Round Me logo">
+        <img src="/assets/logo-96.png" width="38" height="38" alt="Horseshoe Round Me logo">
         <span class="name">Horseshoe Round Me</span>
       </a>
       <nav class="nav" id="siteNav" aria-label="Primary">
@@ -47,16 +48,6 @@
   </header>
 
   <main id="main">
-  <section class="vday-strip" aria-label="Veterans Day" data-until="2026-11-12T06:00:00Z">
-    <div class="wrap vday-inner">
-      <div>
-        <span class="eyebrow">Nov 11 &middot; Veterans Day</span>
-        <h2>VETERANS DAY. UNIFORM OPTIONAL.</h2>
-        <p>Show up to the free-breakfast line in something better than a 2009 PT shirt.</p>
-      </div>
-      <a class="btn btn-primary" href="#cartoon-tees">Shop the drop &rarr;</a>
-    </div>
-  </section>
   <section class="page-hero">
     <div class="wrap">
       <span class="eyebrow">The full drop</span>
@@ -72,7 +63,7 @@
       <h2 class="shop-sub" id="cartoon-tees">Cartoon Tees</h2>
       <div class="drops">
         <a class="drop" href="https://horseshoe-round-me.printify.me/product/32602777" rel="noopener noreferrer" target="_blank">
-          <span class="drop-media"><picture><source srcset="/assets/products/battle-buddy-tee.webp" type="image/webp"><img src="/assets/products/battle-buddy-tee.jpg" alt="Battle Buddy Tee" width="600" height="600" loading="lazy" decoding="async"></picture></span>
+          <span class="drop-media"><picture><source srcset="/assets/products/battle-buddy-tee.webp" type="image/webp"><img src="/assets/products/battle-buddy-tee.jpg" alt="Battle Buddy Tee" width="600" height="600" loading="eager" fetchpriority="high" decoding="async"></picture></span>
           <span class="badge">Cartoon tee</span>
           <h3>Battle Buddy Tee</h3>
           <p>For the one who covered your shift, your excuse, and your bar tab. Never leave a buddy behind.</p>
@@ -80,7 +71,7 @@
           <span class="get">Shop tee &rarr;</span>
         </a>
         <a class="drop" href="https://horseshoe-round-me.printify.me/product/32326600" rel="noopener noreferrer" target="_blank">
-          <span class="drop-media"><picture><source srcset="/assets/products/e4-mafia-tee.webp" type="image/webp"><img src="/assets/products/e4-mafia-tee.jpg" alt="E-4 Mafia Tee" width="600" height="600" loading="lazy" decoding="async"></picture></span>
+          <span class="drop-media"><picture><source srcset="/assets/products/e4-mafia-tee.webp" type="image/webp"><img src="/assets/products/e4-mafia-tee.jpg" alt="E-4 Mafia Tee" width="600" height="600" loading="eager" decoding="async"></picture></span>
           <span class="badge">Cartoon tee</span>
           <h3>E-4 Mafia Tee</h3>
           <p>Black Gildan tee for junior-enlisted survival, questionable taskings, and getting voluntold.</p>
@@ -88,7 +79,7 @@
           <span class="get">Shop tee →</span>
         </a>
         <a class="drop" href="https://horseshoe-round-me.printify.me/product/32326232" rel="noopener noreferrer" target="_blank">
-          <span class="drop-media"><picture><source srcset="/assets/products/blue-falcon-tee.webp" type="image/webp"><img src="/assets/products/blue-falcon-tee.jpg" alt="Blue Falcon Tee" width="600" height="600" loading="lazy" decoding="async"></picture></span>
+          <span class="drop-media"><picture><source srcset="/assets/products/blue-falcon-tee.webp" type="image/webp"><img src="/assets/products/blue-falcon-tee.jpg" alt="Blue Falcon Tee" width="600" height="600" loading="eager" decoding="async"></picture></span>
           <span class="badge">Cartoon tee</span>
           <h3>Blue Falcon Tee</h3>
           <p>For every unit's favorite snitch. Wear it loud; deny everything at formation.</p>
@@ -361,7 +352,7 @@
   <footer>
     <div class="wrap">
       <div>
-        <div class="foot-brand"><img src="/assets/logo.png" width="46" height="46" alt=""><span>Horseshoe Round Me</span></div>
+        <div class="foot-brand"><img src="/assets/logo-96.png" width="46" height="46" alt=""><span>Horseshoe Round Me</span></div>
         <div class="foot-links">
           <a href="/shop">Shop</a>
           <a href="/gear">Gear</a>
