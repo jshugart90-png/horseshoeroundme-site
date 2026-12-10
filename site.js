@@ -8,6 +8,12 @@
 })();
 
 (function () {
+  // Footer copyright year follows the clock; the HTML keeps a static 2026 as the no-JS fallback.
+  var y = String(new Date().getFullYear());
+  Array.prototype.forEach.call(document.querySelectorAll('[data-year]'), function (el) { el.textContent = y; });
+})();
+
+(function () {
   var nav = document.getElementById('siteNav');
   var toggle = document.getElementById('navToggle');
   function closeNav() {
@@ -269,14 +275,13 @@
       overlay.setAttribute('aria-modal', 'true');
       overlay.setAttribute('aria-labelledby', 'signupPopupTitle');
       overlay.setAttribute('aria-hidden', 'true');
-      // Copy is short brand-voice placeholder — flag for script bay polish.
       overlay.innerHTML =
         '<div class="signup-popup-backdrop" data-signup-dismiss></div>' +
         '<div class="signup-popup-panel">' +
           '<button type="button" class="signup-popup-close" aria-label="Close" data-signup-dismiss>&times;</button>' +
           '<span class="eyebrow">Free download when you subscribe</span>' +
           '<h2 id="signupPopupTitle">Gather Round Starter Pack</h2>' +
-          '<p class="signup-popup-lead">PL Survival Card, Barracks Leadership One-Pagers, and a Counseling Joke Template. Subscribe and the download button shows up right here. No inbox scavenger hunt. One email a week after that. No spam, no exit survey.</p>' +
+          '<p class="signup-popup-lead">Sign up for the weekly email and the Gather Round Starter Pack download shows up right here: PL Survival Card, Barracks Leadership One-Pagers, and a Counseling Joke Template. One email a week. Unsubscribe anytime.</p>' +
           '<div class="form signup-popup-form" data-beehiiv-mount data-signup-popup-mount>' +
             '<p class="beehiiv-fallback"><a class="btn btn-primary" href="https://horseshoeroundme.beehiiv.com/?modal=signup">Sign me up</a></p>' +
             '<p class="fineprint">Unsubscribe anytime.</p>' +

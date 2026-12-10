@@ -19,6 +19,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+#newsletter{scroll-margin-top:82px} /* sticky topbar is 66px tall */
 body{background:var(--ink);color:var(--cream-bright);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 a{color:inherit;text-decoration:none}

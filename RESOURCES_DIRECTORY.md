@@ -406,10 +406,6 @@ Entry point for Veteran-owned and service-disabled Veteran-owned small business 
 
 Disaster-response nonprofit that deploys Veterans and first responders for domestic and international relief missions.
 
-### [The Mission Continues](https://missioncontinues.org/)
-
-Connects Veterans to community service missions and leadership opportunities that rebuild purpose after military service.
-
 ### [Move United](https://moveunitedsport.org/)
 
 National adaptive sports organization (merger of Disabled Sports USA and Adaptive Sports USA) with programs for wounded Warriors.
