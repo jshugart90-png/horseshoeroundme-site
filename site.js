@@ -280,8 +280,8 @@
         '<div class="signup-popup-panel">' +
           '<button type="button" class="signup-popup-close" aria-label="Close" data-signup-dismiss>&times;</button>' +
           '<span class="eyebrow">Free download when you subscribe</span>' +
-          '<h2 id="signupPopupTitle">Gather Round Starter Pack</h2>' +
-          '<p class="signup-popup-lead">Sign up for the weekly email and the Gather Round Starter Pack download shows up right here: PL Survival Card, Barracks Leadership One-Pagers, and a Counseling Joke Template. One email a week. Unsubscribe anytime.</p>' +
+          '<h2 id="signupPopupTitle">HRM Starter Pack</h2>' +
+          '<p class="signup-popup-lead">Sign up for the weekly email and the HRM Starter Pack download shows up right here: PL Survival Card, Barracks Leadership One-Pagers, and HRM Form 0-FOUL, a parody counseling statement for roasting your battle buddy. One email a week. Unsubscribe anytime.</p>' +
           '<div class="form signup-popup-form" data-beehiiv-mount data-signup-popup-mount>' +
             '<p class="beehiiv-fallback"><a class="btn btn-primary" href="https://horseshoeroundme.beehiiv.com/?modal=signup">Sign me up</a></p>' +
             '<p class="fineprint">Unsubscribe anytime.</p>' +
@@ -339,10 +339,10 @@
       panel.innerHTML =
         '<button type="button" class="signup-popup-close" aria-label="Close" data-signup-dismiss>&times;</button>' +
         '<span class="eyebrow">You\'re on the roster</span>' +
-        '<h2 id="signupPopupTitle">Gather Round Starter Pack</h2>' +
+        '<h2 id="signupPopupTitle">HRM Starter Pack</h2>' +
         '<p class="signup-popup-lead">Signed, sealed, accounted for. Your pack is right here. No waiting on an email that\'s still at the motor pool.</p>' +
         '<p><a class="btn btn-primary signup-popup-dl" href="' + PACK_URL + '" download>Download the Starter Pack (.zip)</a></p>' +
-        '<p class="fineprint">PL Survival Card, Barracks Leadership One-Pagers, Counseling Joke Template. Newsletter hits once a week.</p>';
+        '<p class="fineprint">PL Survival Card, Barracks Leadership One-Pagers, HRM Form 0-FOUL parody counseling statement. Newsletter hits once a week.</p>';
       var btn = panel.querySelector('.signup-popup-dl');
       if (btn) btn.focus();
     }
